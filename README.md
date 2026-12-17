@@ -1,6 +1,6 @@
-# PyLadies South Tyrol — Code & Cakes 🍰🐍
+# PyLadies South Tyrol — Code & Cake 🍰🐍
 
-A small Python project for practicing **test-driven development (TDD)** at our PyLadies South Tyrol meetup, before tackling [Advent of Code](https://adventofcode.com/2026) puzzles together.
+A small Python project for practicing **test-driven development** [(TDD)](https://martinfowler.com/bliki/TestDrivenDevelopment.html) at our PyLadies South Tyrol meetup, before tackling [Advent of Code](https://adventofcode.com/2026) puzzles together.
 
 ## Project files
 
@@ -27,7 +27,7 @@ Activate the virtual environment:
 - **Windows PowerShell:** `.\.venv\Scripts\Activate.ps1`
 - **Windows CMD:** `.venv\Scripts\activate.bat`
 
-We will use the pytest Python package.
+We will use the [pytest](https://docs.pytest.org/en/stable/) Python package.
 Install it as dependency:
 
 ```bash
